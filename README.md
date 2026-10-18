@@ -9,7 +9,7 @@ Local-first health memory on your phone, with a new desktop demo for richer revi
 
 [![Health Passport — GitHub Pages](docs/preview.png)](https://carlkho-minerva.github.io/health-passport-android/)
 
-[Desktop Demo](https://www.youtube.com/watch?v=nOmOFmkr5FY) · [Google Play](https://play.google.com/store/apps/details?id=com.carlkho.healthpassport) · [Somach Deck](https://somach.vercel.app/projects/health-passport/slides.html) · [Google H2S Deck](https://docs.google.com/presentation/d/1DLgy1nI2aO-iPBa0qkYUXplq36C5u0pRda9_bHDLgfk/edit?usp=sharing)
+[Desktop Demo](https://www.youtube.com/watch?v=nOmOFmkr5FY) · [Google Play](https://play.google.com/store/apps/details?id=com.carlkho.healthpassport) · [Somach Deck](https://carlkho.com/projects/health-passport/slides.html) · [Google H2S Deck](https://docs.google.com/presentation/d/1DLgy1nI2aO-iPBa0qkYUXplq36C5u0pRda9_bHDLgfk/edit?usp=sharing)
 
 ---
 
@@ -142,7 +142,7 @@ adb install app/build/outputs/apk/debug/app-debug.apk
 - [GitHub Pages](https://carlkho-minerva.github.io/health-passport-android/)
 - [Desktop Demo](https://www.youtube.com/watch?v=nOmOFmkr5FY)
 - [Google Play](https://play.google.com/store/apps/details?id=com.carlkho.healthpassport)
-- [Somach Deck](https://somach.vercel.app/projects/health-passport/slides.html)
+- [Somach Deck](https://carlkho.com/projects/health-passport/slides.html)
 
 ---
 
