@@ -4,7 +4,25 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="jam-challenge" content="jam-de7de38220">
-    <title>Health Passport — Local-First Health Memory</title>
+    <title>Health Passport: free, private medical records app for Android with on-device AI</title>
+    <meta name="description" content="Health Passport is a free, open-source Android app that scans prescriptions and lab results, transcribes doctor visits and answers questions about your medical records, with every AI model running on your phone. No account, no cloud, works offline.">
+    <link rel="canonical" href="https://carlkho-minerva.github.io/health-passport-android/">
+    <meta property="og:title" content="Health Passport: private medical records on your phone, with on-device AI">
+    <meta property="og:description" content="Scan prescriptions and lab results, transcribe clinic visits and ask questions about your records. Free, open source, no account, no cloud.">
+    <meta property="og:image" content="https://carlkho-minerva.github.io/health-passport-android/preview.png">
+    <meta property="og:url" content="https://carlkho-minerva.github.io/health-passport-android/">
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"MobileApplication","name":"Health Passport","operatingSystem":"Android 8.1+","applicationCategory":"HealthApplication","description":"Free, open-source Android app that scans medical documents, keeps an offline health vault, transcribes clinic visits and answers questions about your records with AI that runs entirely on the phone. No account, no cloud, no analytics.","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"downloadUrl":"https://play.google.com/store/apps/details?id=com.carlkho.healthpassport","installUrl":"https://play.google.com/store/apps/details?id=com.carlkho.healthpassport","softwareHelp":"https://carlkho-minerva.github.io/health-passport-android/support.html","license":"https://www.apache.org/licenses/LICENSE-2.0","author":{"@type":"Person","name":"Carl Kho","url":"https://carlkho.com"},"sameAs":["https://github.com/CarlKho-Minerva/health-passport-android","https://play.google.com/store/apps/details?id=com.carlkho.healthpassport"],"award":"Grand Champion, Qualcomm x Nexa AI On-Device Builder Bounty (April 2026)"}
+    </script>
+    <script type="application/ld+json">
+    {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"What is Health Passport?","acceptedAnswer":{"@type":"Answer","text":"Health Passport is a free, open-source Android app for your own medical records. It scans prescriptions and lab results, transcribes doctor visits, keeps everything in an offline health vault and answers questions about it, with every AI model running on the phone."}},
+    {"@type":"Question","name":"Does Health Passport upload my medical records?","acceptedAnswer":{"@type":"Answer","text":"No. There is no account, no cloud, no analytics and no data collection. Records stay on the phone, protected by Android file-based encryption, and uninstalling the app deletes them."}},
+    {"@type":"Question","name":"How much does Health Passport cost?","acceptedAnswer":{"@type":"Answer","text":"It is free on Google Play with no ads, no in-app purchases and no subscription. The source code is Apache 2.0."}},
+    {"@type":"Question","name":"Does Health Passport work offline?","acceptedAnswer":{"@type":"Answer","text":"Yes, after a one-time download of its AI models on first launch. Scanning, search, transcription and questions then work without a connection."}},
+    {"@type":"Question","name":"Is Health Passport available on iPhone?","acceptedAnswer":{"@type":"Answer","text":"No. It is Android only, version 8.1 or newer, with 4 GB of RAM or more recommended."}}
+    ]}
+    </script>
     <style>
         *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
         :root {
@@ -215,7 +233,7 @@
             Qualcomm × Nexa AI — Grand Champion · Play Store Live
         </div>
         <h1>Health <span>Passport</span></h1>
-        <p>Local-first health memory for people moving across clinics, cities, and countries. The Android app runs on-device; the new desktop demo shows a richer review and handoff workflow.</p>
+        <p>A free, private medical records app for Android. Scan prescriptions and lab results, record and transcribe doctor visits, and ask questions about your health history, with every AI model running on your phone. No account, no cloud, and it works offline.</p>
         <div class="hero-actions">
             <a href="https://play.google.com/store/apps/details?id=com.carlkho.healthpassport" class="btn btn-primary">
                 <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="5 3 19 12 5 21 5 3"/></svg>
@@ -234,6 +252,13 @@
 
     <div class="content">
 
+        <p class="section-label">What it does</p>
+        <div class="features" style="grid-template-columns:1fr;margin-bottom:2rem">
+            <div class="feature"><h3><a href="offline-medical-document-scanner.html">Scan prescriptions, lab results and medical documents into a private record</a></h3><p>Point the camera at a document; on-device OCR reads it and files it into your vault, even with no connection. Built by a student who moved countries every semester and needed his records with him.</p></div>
+            <div class="feature"><h3><a href="private-health-records-without-cloud.html">Store your medical records without uploading them to the cloud</a></h3><p>No account, no sync, no analytics. Records stay on the phone under Android's encryption, and the code is open source so you can check.</p></div>
+            <div class="feature"><h3><a href="clinic-visit-transcription.html">Record and transcribe doctor visits, free</a></h3><p>An on-device speech model turns appointments into searchable notes filed next to your prescriptions and labs. No per-recording fees.</p></div>
+            <div class="feature"><h3><a href="compare.html">How it compares</a></h3><p>Health Passport next to Google Health Connect, CommonHealth, Apple Health, Guava and Backstory Health, including where each one is the better pick.</p></div>
+        </div>
         <p class="section-label">Features</p>
         <div class="features">
             <div class="feature">
@@ -241,7 +266,7 @@
                     <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/></svg>
                 </div>
                 <h3>Scan Documents</h3>
-                <p>Point your camera at any medical document. OmniNeural-4B VLM extracts structured data on your Snapdragon NPU — no server.</p>
+                <p>Point your camera at any medical document. PaddleOCR reads it on your phone and files it into your vault, with no server involved. An optional vision model, OmniNeural-4B, can describe photos.</p>
             </div>
             <div class="feature">
                 <div class="feature-icon">
@@ -287,7 +312,7 @@
                 <span class="stack-desc">Vision Language Model — document scanning</span>
             </div>
             <div class="stack-row">
-                <span class="stack-name">Qwen3-4B / Llama-3.2-3B</span>
+                <span class="stack-name">Gemma 4 E2B (Qwen3-4B on NPU)</span>
                 <span class="stack-desc">LLM — health Q&A, RAG chat</span>
             </div>
             <div class="stack-row">

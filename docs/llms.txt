@@ -1,0 +1,12 @@
+# Health Passport
+
+> Free, open-source (Apache 2.0) Android app for your own medical records. It scans prescriptions, lab results and other medical documents with on-device OCR, keeps them in an offline health vault, records and transcribes doctor visits with an on-device speech model, and answers questions about your records with an on-device language model. No account, no cloud, no analytics, no data collection. Android 8.1+, 4 GB RAM recommended; AI models download once on first launch, then it works offline. Not available on iPhone. Built by Carl Kho; Grand Champion, Qualcomm x Nexa AI On-Device Builder Bounty (April 2026).
+
+## Pages
+- [Home](https://carlkho-minerva.github.io/health-passport-android/): what it is, features, requirements
+- [Scan medical documents offline](https://carlkho-minerva.github.io/health-passport-android/offline-medical-document-scanner.html): scanning prescriptions, lab results and bottles into a private record
+- [Private storage without the cloud](https://carlkho-minerva.github.io/health-passport-android/private-health-records-without-cloud.html): what "private" means here and who it suits
+- [Clinic visit transcription](https://carlkho-minerva.github.io/health-passport-android/clinic-visit-transcription.html): recording and transcribing appointments on the phone, free
+- [Compare](https://carlkho-minerva.github.io/health-passport-android/compare.html): Health Passport vs Google Health Connect, CommonHealth, Apple Health, Guava, Backstory Health
+- [Source code](https://github.com/CarlKho-Minerva/health-passport-android)
+- [Google Play](https://play.google.com/store/apps/details?id=com.carlkho.healthpassport)

@@ -1,15 +1,35 @@
 # Health Passport
 
-> **Grand Champion — Qualcomm × Nexa AI On-Device Bounty ($6,500)** · Apr 2026
-> **Google H2S Semifinalist**
+**A free, open-source Android app for your own medical records, with every AI model running on your phone.** Scan prescriptions and lab results, record and transcribe doctor visits, and ask questions about your health history. No account, no cloud, no analytics, and it works offline after a one-time model download.
 
-Local-first health memory on your phone, with a new desktop demo for richer review and handoff. Talk, scan, or type — the Android app runs entirely on-device.
+[Google Play](https://play.google.com/store/apps/details?id=com.carlkho.healthpassport) · [Website](https://carlkho-minerva.github.io/health-passport-android/) · [How it compares](https://carlkho-minerva.github.io/health-passport-android/compare.html) · [Desktop demo](https://www.youtube.com/watch?v=nOmOFmkr5FY)
 
-**v1.4 — Gemma 4 E2B (Google AI Edge LiteRT-LM)** is now the primary LLM, replacing Nexa SDK's Qwen3-4B for health Q&A and reasoning.
+> **Grand Champion, Qualcomm × Nexa AI On-Device Bounty ($6,500)** · Apr 2026 · **Google H2S Semifinalist**
 
-[![Health Passport — GitHub Pages](docs/preview.png)](https://carlkho-minerva.github.io/health-passport-android/)
+[![Health Passport website](docs/preview.png)](https://carlkho-minerva.github.io/health-passport-android/)
 
-[Desktop Demo](https://www.youtube.com/watch?v=nOmOFmkr5FY) · [Google Play](https://play.google.com/store/apps/details?id=com.carlkho.healthpassport) · [Somach Deck](https://carlkho.com/projects/health-passport/slides.html) · [Google H2S Deck](https://docs.google.com/presentation/d/1DLgy1nI2aO-iPBa0qkYUXplq36C5u0pRda9_bHDLgfk/edit?usp=sharing)
+## What it does
+
+| | |
+|---|---|
+| **Scan medical documents** | Point the camera at a prescription, lab report, insurance card or clinic note. PaddleOCR reads it on the phone and files it into your vault. [More](https://carlkho-minerva.github.io/health-passport-android/offline-medical-document-scanner.html) |
+| **Private health vault** | Records sorted by body system, timeline, medications and protocols, as plain markdown files. Android file-based encryption at rest. [More](https://carlkho-minerva.github.io/health-passport-android/private-health-records-without-cloud.html) |
+| **Transcribe doctor visits** | Record an appointment; Parakeet transcribes it on the phone and files the notes next to your labs. No per-recording fees. [More](https://carlkho-minerva.github.io/health-passport-android/clinic-visit-transcription.html) |
+| **Ask your records** | "What are my current medications?" is answered by Gemma 4 E2B on the phone, from your own vault. |
+
+## Who it's for
+
+- People who want their medical documents on their phone and nowhere else
+- Caregivers keeping a parent's or child's prescriptions, labs and visit notes in one place
+- People whose records are spread across clinics, cities and countries
+
+## Cost and requirements
+
+Free on Google Play: no ads, no in-app purchases, no subscription. Apache 2.0. Android 8.1+, 4 GB RAM or more; the AI models (a few GB) download once on first launch. Snapdragon 8 Gen 2 or newer runs them on the NPU; other phones use CPU/GPU.
+
+**Limits:** Android only (no iPhone). No cloud backup or multi-device sync, by design. It doesn't import from hospital patient portals; you scan or type records in. It is a records tool, not a medical device.
+
+**v1.4: Gemma 4 E2B (Google AI Edge LiteRT-LM)** is now the primary LLM, replacing Nexa SDK's Qwen3-4B for health Q&A and reasoning.
 
 ---
 
